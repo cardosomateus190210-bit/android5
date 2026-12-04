@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#081321</color>
+    <color name="navy_toolbar">#112238</color>
+    <color name="text_primary">#E9F5FF</color>
+    <color name="text_secondary">#94ADC8</color>
+    <color name="cyan">#5CD7F4</color>
+    <color name="mint">#6CE4BA</color>
+    <color name="red">#FF9D9D</color>
+</resources>

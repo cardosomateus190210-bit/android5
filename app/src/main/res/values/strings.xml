@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AETHER Monitor</string>
+    <string name="brand_title">AETHER</string>
+    <string name="brand_subtitle">ESTA&#199;&#195;O AMBIENTAL</string>
+    <string name="btn_refresh">Atualizar painel</string>
+    <string name="btn_settings">Configurar IP</string>
+    <string name="offline_title">Sem conex&#227;o com a ESP32</string>
+    <string name="offline_message">Conecte o celular &#224; mesma rede Wi-Fi da esta&#231;&#227;o. Confira no Monitor Serial se o IP continua correto.</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="change_ip">Alterar IP da ESP32</string>
+    <string name="connecting">Conectando ao AETHER...</string>
+    <string name="connected">Painel carregado</string>
+    <string name="not_connected">ESP32 indispon&#237;vel</string>
+</resources>
