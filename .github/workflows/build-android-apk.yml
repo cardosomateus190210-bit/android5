@@ -17,8 +17,11 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Configurar Android SDK
-        uses: android-actions/setup-android@v3
+      # A v3 pede o pacote obsoleto "tools", removido do Android SDK em 2026.
+      - name: Configurar Android SDK (atualizado)
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
       - name: Instalar plataforma Android 35
         run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
       - name: Configurar Gradle 8.9
